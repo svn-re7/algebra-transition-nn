@@ -1,0 +1,6182 @@
+[
+  {
+    "form_id": "quadratic_11",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "(x-{a})*(x-{b})=0",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_12",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "(x-{a})*(x-{b})=0",
+    "after_pattern": "{k}*x={scaled_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_13",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "(x-{a})*(x-{b})=0",
+    "after_pattern": "x-{b}=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_14",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "(x-{a})*(x-{b})=0",
+    "after_pattern": "{k}*x+{h}={affine_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_15",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "(x-{a})*(x-{b})=0",
+    "after_pattern": "(x-{b})^2=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_21",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "x^2+{negative_sum}*x+{product}=0",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_22",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "x^2+{negative_sum}*x+{product}=0",
+    "after_pattern": "{k}*x={scaled_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_23",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "x^2+{negative_sum}*x+{product}=0",
+    "after_pattern": "x-{b}=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_24",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "x^2+{negative_sum}*x+{product}=0",
+    "after_pattern": "{k}*x+{h}={affine_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_25",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "x^2+{negative_sum}*x+{product}=0",
+    "after_pattern": "(x-{b})^2=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_31",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "x^2+{negative_sum}*x={negative_product}",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_32",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "x^2+{negative_sum}*x={negative_product}",
+    "after_pattern": "{k}*x={scaled_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_33",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "x^2+{negative_sum}*x={negative_product}",
+    "after_pattern": "x-{b}=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_34",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "x^2+{negative_sum}*x={negative_product}",
+    "after_pattern": "{k}*x+{h}={affine_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_35",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "x^2+{negative_sum}*x={negative_product}",
+    "after_pattern": "(x-{b})^2=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "pow",
+            [
+              "unknown"
+            ],
+            [
+              "number"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_41",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "(2*x-{sum})^2={squared_gap}",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_42",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "(2*x-{sum})^2={squared_gap}",
+    "after_pattern": "{k}*x={scaled_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_43",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "(2*x-{sum})^2={squared_gap}",
+    "after_pattern": "x-{b}=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_44",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "(2*x-{sum})^2={squared_gap}",
+    "after_pattern": "{k}*x+{h}={affine_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_45",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "(2*x-{sum})^2={squared_gap}",
+    "after_pattern": "(x-{b})^2=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_51",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "(x-{a})*({k}*x-{scaled_b})=0",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_52",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "(x-{a})*({k}*x-{scaled_b})=0",
+    "after_pattern": "{k}*x={scaled_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_53",
+    "section": "quadratic",
+    "split": "test",
+    "before_pattern": "(x-{a})*({k}*x-{scaled_b})=0",
+    "after_pattern": "x-{b}=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_54",
+    "section": "quadratic",
+    "split": "val",
+    "before_pattern": "(x-{a})*({k}*x-{scaled_b})=0",
+    "after_pattern": "{k}*x+{h}={affine_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_55",
+    "section": "quadratic",
+    "split": "val",
+    "before_pattern": "(x-{a})*({k}*x-{scaled_b})=0",
+    "after_pattern": "(x-{b})^2=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_61",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "x*(x-{sum})={negative_product}",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_62",
+    "section": "quadratic",
+    "split": "val",
+    "before_pattern": "x*(x-{sum})={negative_product}",
+    "after_pattern": "{k}*x={scaled_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_63",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "x*(x-{sum})={negative_product}",
+    "after_pattern": "x-{b}=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_64",
+    "section": "quadratic",
+    "split": "train",
+    "before_pattern": "x*(x-{sum})={negative_product}",
+    "after_pattern": "{k}*x+{h}={affine_b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "quadratic_65",
+    "section": "quadratic",
+    "split": "val",
+    "before_pattern": "x*(x-{sum})={negative_product}",
+    "after_pattern": "(x-{b})^2=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "pow",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+  },
+  {
+    "form_id": "rational_11",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})=0",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_12",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})=0",
+    "after_pattern": "(x-{b})/(x-{c})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_13",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})=0",
+    "after_pattern": "1/(x-{c})=1/{gap_bc}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_14",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})=0",
+    "after_pattern": "((x-{b})*(x-{a}))/(x-{a})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_15",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})=0",
+    "after_pattern": "(x-{b})/(x-{c})=(x-{b})/(x-{d})",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_21",
+    "section": "rational",
+    "split": "val",
+    "before_pattern": "(x-{a})/(x-{c})=(x-{a})/{gap_bc}",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_22",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "(x-{a})/(x-{c})=(x-{a})/{gap_bc}",
+    "after_pattern": "(x-{b})/(x-{c})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_23",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "(x-{a})/(x-{c})=(x-{a})/{gap_bc}",
+    "after_pattern": "1/(x-{c})=1/{gap_bc}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_24",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "(x-{a})/(x-{c})=(x-{a})/{gap_bc}",
+    "after_pattern": "((x-{b})*(x-{a}))/(x-{a})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_25",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "(x-{a})/(x-{c})=(x-{a})/{gap_bc}",
+    "after_pattern": "(x-{b})/(x-{c})=(x-{b})/(x-{d})",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_31",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b}))/((x-{c})*(x-{d}))=0",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_32",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b}))/((x-{c})*(x-{d}))=0",
+    "after_pattern": "(x-{b})/(x-{c})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_33",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "((x-{a})*(x-{b}))/((x-{c})*(x-{d}))=0",
+    "after_pattern": "1/(x-{c})=1/{gap_bc}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_34",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "((x-{a})*(x-{b}))/((x-{c})*(x-{d}))=0",
+    "after_pattern": "((x-{b})*(x-{a}))/(x-{a})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_35",
+    "section": "rational",
+    "split": "val",
+    "before_pattern": "((x-{a})*(x-{b}))/((x-{c})*(x-{d}))=0",
+    "after_pattern": "(x-{b})/(x-{c})=(x-{b})/(x-{d})",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_41",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "(x-{a})/(x-{c})=((x-{a})*(x-{b}+{k}))/({k}*(x-{c}))",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_42",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "(x-{a})/(x-{c})=((x-{a})*(x-{b}+{k}))/({k}*(x-{c}))",
+    "after_pattern": "(x-{b})/(x-{c})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_43",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "(x-{a})/(x-{c})=((x-{a})*(x-{b}+{k}))/({k}*(x-{c}))",
+    "after_pattern": "1/(x-{c})=1/{gap_bc}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_44",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "(x-{a})/(x-{c})=((x-{a})*(x-{b}+{k}))/({k}*(x-{c}))",
+    "after_pattern": "((x-{b})*(x-{a}))/(x-{a})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_45",
+    "section": "rational",
+    "split": "val",
+    "before_pattern": "(x-{a})/(x-{c})=((x-{a})*(x-{b}+{k}))/({k}*(x-{c}))",
+    "after_pattern": "(x-{b})/(x-{c})=(x-{b})/(x-{d})",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_51",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b})+{k}*(x-{c}))/(x-{c})={k}",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_52",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b})+{k}*(x-{c}))/(x-{c})={k}",
+    "after_pattern": "(x-{b})/(x-{c})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_53",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "((x-{a})*(x-{b})+{k}*(x-{c}))/(x-{c})={k}",
+    "after_pattern": "1/(x-{c})=1/{gap_bc}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_54",
+    "section": "rational",
+    "split": "val",
+    "before_pattern": "((x-{a})*(x-{b})+{k}*(x-{c}))/(x-{c})={k}",
+    "after_pattern": "((x-{b})*(x-{a}))/(x-{a})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_55",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b})+{k}*(x-{c}))/(x-{c})={k}",
+    "after_pattern": "(x-{b})/(x-{c})=(x-{b})/(x-{d})",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_61",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})+{k}={k}",
+    "after_pattern": "x={b}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "div",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_62",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})+{k}={k}",
+    "after_pattern": "(x-{b})/(x-{c})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "div",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_63",
+    "section": "rational",
+    "split": "train",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})+{k}={k}",
+    "after_pattern": "1/(x-{c})=1/{gap_bc}",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "div",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "number"
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_64",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})+{k}={k}",
+    "after_pattern": "((x-{b})*(x-{a}))/(x-{a})=0",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "div",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "rational_65",
+    "section": "rational",
+    "split": "test",
+    "before_pattern": "((x-{a})*(x-{b}))/(x-{c})+{k}={k}",
+    "after_pattern": "(x-{b})/(x-{c})=(x-{b})/(x-{d})",
+    "relation_kind": "equality",
+    "structure_key": [
+      [
+        "equal",
+        [
+          "add",
+          [
+            "div",
+            [
+              "multiply",
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "add",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ]
+            ],
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "equal",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ],
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+  },
+  {
+    "form_id": "inequality_11",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "t*(x-{b}){rel}0",
+    "after_pattern": "x{rel}{b}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_12",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "t*(x-{b}){rel}0",
+    "after_pattern": "x-{b}{rel}0",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "weak",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_13",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "t*(x-{b}){rel}0",
+    "after_pattern": "{k}*x{rel}{scaled_b}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_14",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "t*(x-{b}){rel}0",
+    "after_pattern": "{k}*x+{h}{rel}{affine_b}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "weak",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_15",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "t*(x-{b}){rel}0",
+    "after_pattern": "(x-{b})/{k}+{h}{rel}{h}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "multiply",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_21",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "t*x{rel}t*{b}",
+    "after_pattern": "x{rel}{b}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "multiply",
+          [
+            "parameter"
+          ],
+          [
+            "unknown"
+          ]
+        ]
+      ],
+      [
+        "weak",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_22",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "t*x{rel}t*{b}",
+    "after_pattern": "x-{b}{rel}0",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "multiply",
+          [
+            "parameter"
+          ],
+          [
+            "unknown"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_23",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "t*x{rel}t*{b}",
+    "after_pattern": "{k}*x{rel}{scaled_b}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "multiply",
+          [
+            "parameter"
+          ],
+          [
+            "unknown"
+          ]
+        ]
+      ],
+      [
+        "weak",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_24",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "t*x{rel}t*{b}",
+    "after_pattern": "{k}*x+{h}{rel}{affine_b}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "multiply",
+          [
+            "parameter"
+          ],
+          [
+            "unknown"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_25",
+    "section": "inequality",
+    "split": "val",
+    "before_pattern": "t*x{rel}t*{b}",
+    "after_pattern": "(x-{b})/{k}+{h}{rel}{h}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "weak",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "multiply",
+          [
+            "parameter"
+          ],
+          [
+            "unknown"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_31",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "(x-{b})/t{rel}0",
+    "after_pattern": "x{rel}{b}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_32",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "(x-{b})/t{rel}0",
+    "after_pattern": "x-{b}{rel}0",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "weak",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_33",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "(x-{b})/t{rel}0",
+    "after_pattern": "{k}*x{rel}{scaled_b}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_34",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "(x-{b})/t{rel}0",
+    "after_pattern": "{k}*x+{h}{rel}{affine_b}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "weak",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_35",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "(x-{b})/t{rel}0",
+    "after_pattern": "(x-{b})/{k}+{h}{rel}{h}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "div",
+          [
+            "add",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "parameter"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_41",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "x/t+{h}{rel}{b}/t+{h}",
+    "after_pattern": "x{rel}{b}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "div",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "div",
+            [
+              "unknown"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "weak",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_42",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "x/t+{h}{rel}{b}/t+{h}",
+    "after_pattern": "x-{b}{rel}0",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "div",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "div",
+            [
+              "unknown"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "strict",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_43",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "x/t+{h}{rel}{b}/t+{h}",
+    "after_pattern": "{k}*x{rel}{scaled_b}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "div",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "div",
+            [
+              "unknown"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "weak",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_44",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "x/t+{h}{rel}{b}/t+{h}",
+    "after_pattern": "{k}*x+{h}{rel}{affine_b}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "div",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "div",
+            [
+              "unknown"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "strict",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_45",
+    "section": "inequality",
+    "split": "val",
+    "before_pattern": "x/t+{h}{rel}{b}/t+{h}",
+    "after_pattern": "(x-{b})/{k}+{h}{rel}{h}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "weak",
+        [
+          "add",
+          [
+            "div",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "div",
+            [
+              "unknown"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_51",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "{k}*x+{h}{rel}({k}-t)*x+(t*{b}+{h})",
+    "after_pattern": "x{rel}{b}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "negative",
+                [
+                  "parameter"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "strict",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_52",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "{k}*x+{h}{rel}({k}-t)*x+(t*{b}+{h})",
+    "after_pattern": "x-{b}{rel}0",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "negative",
+                [
+                  "parameter"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "weak",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_53",
+    "section": "inequality",
+    "split": "val",
+    "before_pattern": "{k}*x+{h}{rel}({k}-t)*x+(t*{b}+{h})",
+    "after_pattern": "{k}*x{rel}{scaled_b}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "negative",
+                [
+                  "parameter"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "strict",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_54",
+    "section": "inequality",
+    "split": "val",
+    "before_pattern": "{k}*x+{h}{rel}({k}-t)*x+(t*{b}+{h})",
+    "after_pattern": "{k}*x+{h}{rel}{affine_b}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "negative",
+                [
+                  "parameter"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ],
+      [
+        "weak",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_55",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "{k}*x+{h}{rel}({k}-t)*x+(t*{b}+{h})",
+    "after_pattern": "(x-{b})/{k}+{h}{rel}{h}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "add",
+              [
+                "negative",
+                [
+                  "parameter"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_61",
+    "section": "inequality",
+    "split": "test",
+    "before_pattern": "({k}*x-{scaled_b})/t+{h}{rel}{h}",
+    "after_pattern": "x{rel}{b}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "multiply",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "weak",
+        [
+          "number"
+        ],
+        [
+          "unknown"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_62",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "({k}*x-{scaled_b})/t+{h}{rel}{h}",
+    "after_pattern": "x-{b}{rel}0",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "multiply",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "add",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_63",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "({k}*x-{scaled_b})/t+{h}{rel}{h}",
+    "after_pattern": "{k}*x{rel}{scaled_b}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "multiply",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "weak",
+        [
+          "multiply",
+          [
+            "number"
+          ],
+          [
+            "unknown"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_64",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "({k}*x-{scaled_b})/t+{h}{rel}{h}",
+    "after_pattern": "{k}*x+{h}{rel}{affine_b}",
+    "relation_kind": "strict",
+    "structure_key": [
+      [
+        "strict",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "multiply",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "strict",
+        [
+          "add",
+          [
+            "multiply",
+            [
+              "number"
+            ],
+            [
+              "unknown"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  },
+  {
+    "form_id": "inequality_65",
+    "section": "inequality",
+    "split": "train",
+    "before_pattern": "({k}*x-{scaled_b})/t+{h}{rel}{h}",
+    "after_pattern": "(x-{b})/{k}+{h}{rel}{h}",
+    "relation_kind": "weak",
+    "structure_key": [
+      [
+        "weak",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "multiply",
+                [
+                  "number"
+                ],
+                [
+                  "unknown"
+                ]
+              ],
+              [
+                "number"
+              ]
+            ],
+            [
+              "parameter"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ],
+      [
+        "weak",
+        [
+          "add",
+          [
+            "div",
+            [
+              "add",
+              [
+                "number"
+              ],
+              [
+                "unknown"
+              ]
+            ],
+            [
+              "number"
+            ]
+          ],
+          [
+            "number"
+          ]
+        ],
+        [
+          "number"
+        ]
+      ]
+    ],
+    "method": "author_generated",
+    "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+  }
+]

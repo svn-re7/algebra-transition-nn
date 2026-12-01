@@ -1,0 +1,23 @@
+{
+  "dataset_sha256": "25c91fe89692f6731349206e23506d73e25d73d07f63c3392ca5af2f08202ce7",
+  "program": "LR8.exe",
+  "program_sha256": "249968845d73bdb81c3441769172cf98dbd80d82218cec06a681640072f5ec97",
+  "width": 131,
+  "hidden": 16,
+  "outputs": 1,
+  "activation_hidden": "sigmoid",
+  "activation_output": "sigmoid",
+  "optimizer": "backpropagation",
+  "initialization": "Стандартное распр.",
+  "initialization_seed_exposed": false,
+  "epochs": 10,
+  "learning_rate": 0.08,
+  "data_scaling": "none",
+  "shuffle": false,
+  "export_score_decimals": 4,
+  "train_import_seconds": 1439.453313,
+  "training_seconds": 556.7350000001024,
+  "predictions_sha256": "5ed914406f2113d5354a031af75083c1fcbc00640967372da78c72d9a326efb6",
+  "freeze_scores_sha256": "39eabe9f0b2fccff44daf777b7fb86bc56d55768dc42891519b945dcfd3ea0b5",
+  "project_sha256": "8a63143dd7a2c0d3baa3dcee00bcd94c459a49f0343e05ee38da3682faf6dece"
+}

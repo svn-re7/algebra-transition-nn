@@ -1,0 +1,185 @@
+{
+  "rows": 7200,
+  "forms": 90,
+  "pairs": 3600,
+  "empty_required_cells": 0,
+  "input_length": {
+    "min": 19,
+    "max": 96,
+    "padded": 120
+  },
+  "split_section_label_counts": [
+    {
+      "split": "test",
+      "section": "inequality",
+      "label": 0,
+      "rows": 400
+    },
+    {
+      "split": "test",
+      "section": "inequality",
+      "label": 1,
+      "rows": 400
+    },
+    {
+      "split": "test",
+      "section": "quadratic",
+      "label": 0,
+      "rows": 400
+    },
+    {
+      "split": "test",
+      "section": "quadratic",
+      "label": 1,
+      "rows": 400
+    },
+    {
+      "split": "test",
+      "section": "rational",
+      "label": 0,
+      "rows": 400
+    },
+    {
+      "split": "test",
+      "section": "rational",
+      "label": 1,
+      "rows": 400
+    },
+    {
+      "split": "train",
+      "section": "inequality",
+      "label": 0,
+      "rows": 640
+    },
+    {
+      "split": "train",
+      "section": "inequality",
+      "label": 1,
+      "rows": 640
+    },
+    {
+      "split": "train",
+      "section": "quadratic",
+      "label": 0,
+      "rows": 640
+    },
+    {
+      "split": "train",
+      "section": "quadratic",
+      "label": 1,
+      "rows": 640
+    },
+    {
+      "split": "train",
+      "section": "rational",
+      "label": 0,
+      "rows": 640
+    },
+    {
+      "split": "train",
+      "section": "rational",
+      "label": 1,
+      "rows": 640
+    },
+    {
+      "split": "val",
+      "section": "inequality",
+      "label": 0,
+      "rows": 160
+    },
+    {
+      "split": "val",
+      "section": "inequality",
+      "label": 1,
+      "rows": 160
+    },
+    {
+      "split": "val",
+      "section": "quadratic",
+      "label": 0,
+      "rows": 160
+    },
+    {
+      "split": "val",
+      "section": "quadratic",
+      "label": 1,
+      "rows": 160
+    },
+    {
+      "split": "val",
+      "section": "rational",
+      "label": 0,
+      "rows": 160
+    },
+    {
+      "split": "val",
+      "section": "rational",
+      "label": 1,
+      "rows": 160
+    }
+  ],
+  "context_only_lookup": {
+    "test": {
+      "examples": 2400,
+      "contrast_pairs": 900,
+      "control_pairs": 300,
+      "contrast_accuracy": 0.3411111111111111,
+      "control_accuracy": 0.2833333333333333,
+      "control_change_rate": 0.44666666666666666,
+      "accuracy": 0.5254166666666666,
+      "false_acceptance": 0.5391666666666667,
+      "false_rejection": 0.41,
+      "tn": 553,
+      "fp": 647,
+      "fn": 492,
+      "tp": 708
+    },
+    "by_section": {
+      "inequality": {
+        "examples": 800,
+        "contrast_pairs": 300,
+        "control_pairs": 100,
+        "contrast_accuracy": 0.42333333333333334,
+        "control_accuracy": 0.25,
+        "control_change_rate": 0.5,
+        "accuracy": 0.4825,
+        "false_acceptance": 0.5725,
+        "false_rejection": 0.4625,
+        "tn": 171,
+        "fp": 229,
+        "fn": 185,
+        "tp": 215
+      },
+      "rational": {
+        "examples": 800,
+        "contrast_pairs": 300,
+        "control_pairs": 100,
+        "contrast_accuracy": 0.28,
+        "control_accuracy": 0.31,
+        "control_change_rate": 0.42000000000000004,
+        "accuracy": 0.5475,
+        "false_acceptance": 0.52,
+        "false_rejection": 0.385,
+        "tn": 192,
+        "fp": 208,
+        "fn": 154,
+        "tp": 246
+      },
+      "quadratic": {
+        "examples": 800,
+        "contrast_pairs": 300,
+        "control_pairs": 100,
+        "contrast_accuracy": 0.32,
+        "control_accuracy": 0.29,
+        "control_change_rate": 0.42000000000000004,
+        "accuracy": 0.54625,
+        "false_acceptance": 0.525,
+        "false_rejection": 0.3825,
+        "tn": 190,
+        "fp": 210,
+        "fn": 153,
+        "tp": 247
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "dataset_sha256": "25c91fe89692f6731349206e23506d73e25d73d07f63c3392ca5af2f08202ce7",
+  "test_forms": 30,
+  "models": {
+    "lr8/mlp_raw": {
+      "threshold": 0.3923,
+      "examples": 2400,
+      "contrast_pairs": 900,
+      "control_pairs": 300,
+      "contrast_accuracy": 0.0044444444444444444,
+      "control_accuracy": 0.51,
+      "control_change_rate": 0.0033333333333332993,
+      "accuracy": 0.5020833333333333,
+      "false_acceptance": 0.21,
+      "false_rejection": 0.7858333333333334,
+      "tn": 948,
+      "fp": 252,
+      "fn": 943,
+      "tp": 257
+    },
+    "lr8/mlp_structured": {
+      "threshold": 0.3866,
+      "examples": 2400,
+      "contrast_pairs": 900,
+      "control_pairs": 300,
+      "contrast_accuracy": 0.06555555555555556,
+      "control_accuracy": 0.53,
+      "control_change_rate": 0.020000000000000018,
+      "accuracy": 0.5275,
+      "false_acceptance": 0.295,
+      "false_rejection": 0.65,
+      "tn": 846,
+      "fp": 354,
+      "fn": 780,
+      "tp": 420
+    },
+    "python/gru": {
+      "threshold": 0.4236959218978882,
+      "examples": 2400,
+      "contrast_pairs": 900,
+      "control_pairs": 300,
+      "contrast_accuracy": 0.5433333333333333,
+      "control_accuracy": 0.63,
+      "control_change_rate": 0.1233333333333333,
+      "accuracy": 0.7125,
+      "false_acceptance": 0.31833333333333336,
+      "false_rejection": 0.25666666666666665,
+      "tn": 818,
+      "fp": 382,
+      "fn": 308,
+      "tp": 892
+    },
+    "python/mlp_raw": {
+      "threshold": 0.5196556448936464,
+      "examples": 2400,
+      "contrast_pairs": 900,
+      "control_pairs": 300,
+      "contrast_accuracy": 0.006666666666666667,
+      "control_accuracy": 0.52,
+      "control_change_rate": 0.010000000000000009,
+      "accuracy": 0.505,
+      "false_acceptance": 0.41,
+      "false_rejection": 0.58,
+      "tn": 708,
+      "fp": 492,
+      "fn": 696,
+      "tp": 504
+    },
+    "python/mlp_structured": {
+      "threshold": 0.5665025115013124,
+      "examples": 2400,
+      "contrast_pairs": 900,
+      "control_pairs": 300,
+      "contrast_accuracy": 0.18222222222222223,
+      "control_accuracy": 0.62,
+      "control_change_rate": 0.0,
+      "accuracy": 0.5958333333333333,
+      "false_acceptance": 0.09916666666666667,
+      "false_rejection": 0.7091666666666666,
+      "tn": 1081,
+      "fp": 119,
+      "fn": 851,
+      "tp": 349
+    }
+  },
+  "mlp_effect": {
+    "lr8": {
+      "difference": 0.06111111111111111,
+      "ci95": [
+        0.034444444444444444,
+        0.09
+      ],
+      "test_forms": 30,
+      "resamples": 10000,
+      "seed": 281
+    },
+    "python": {
+      "difference": 0.17555555555555555,
+      "ci95": [
+        0.09444444444444444,
+        0.25666666666666665
+      ],
+      "test_forms": 30,
+      "resamples": 10000,
+      "seed": 281
+    }
+  }
+}

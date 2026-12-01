@@ -1,0 +1,310 @@
+{
+  "seed": 61121,
+  "sympy_version": "1.14.0",
+  "dataset_sha256": "25c91fe89692f6731349206e23506d73e25d73d07f63c3392ca5af2f08202ce7",
+  "rows": 7200,
+  "pairs": 3600,
+  "forms": 90,
+  "discarded_candidates": {
+    "duplicate_transition_context": 10
+  },
+  "splits": {
+    "train": {
+      "quadratic": {
+        "forms": 16,
+        "rows": 1280,
+        "labels": {
+          "0": 640,
+          "1": 640
+        },
+        "pair_types": {
+          "contrast": 480,
+          "control_positive": 80,
+          "control_negative": 80
+        },
+        "summed_source_length": {
+          "min": 53,
+          "max": 78
+        },
+        "context_type_by_label": {
+          "!=": {
+            "0": 288,
+            "1": 288
+          },
+          "!=,!=": {
+            "0": 128,
+            "1": 128
+          },
+          "<=": {
+            "0": 110,
+            "1": 110
+          },
+          ">=": {
+            "0": 114,
+            "1": 114
+          }
+        }
+      },
+      "rational": {
+        "forms": 16,
+        "rows": 1280,
+        "labels": {
+          "1": 640,
+          "0": 640
+        },
+        "pair_types": {
+          "contrast": 480,
+          "control_positive": 80,
+          "control_negative": 80
+        },
+        "summed_source_length": {
+          "min": 67,
+          "max": 132
+        },
+        "context_type_by_label": {
+          "!=": {
+            "0": 288,
+            "1": 288
+          },
+          "!=,!=": {
+            "0": 128,
+            "1": 128
+          },
+          "<=": {
+            "0": 112,
+            "1": 112
+          },
+          ">=": {
+            "0": 112,
+            "1": 112
+          }
+        }
+      },
+      "inequality": {
+        "forms": 16,
+        "rows": 1280,
+        "labels": {
+          "0": 640,
+          "1": 640
+        },
+        "pair_types": {
+          "contrast": 480,
+          "control_positive": 80,
+          "control_negative": 80
+        },
+        "summed_source_length": {
+          "min": 52,
+          "max": 86
+        },
+        "context_type_by_label": {
+          "negative": {
+            "0": 318,
+            "1": 318
+          },
+          "positive": {
+            "0": 322,
+            "1": 322
+          }
+        }
+      }
+    },
+    "val": {
+      "quadratic": {
+        "forms": 4,
+        "rows": 320,
+        "labels": {
+          "0": 160,
+          "1": 160
+        },
+        "pair_types": {
+          "contrast": 120,
+          "control_positive": 20,
+          "control_negative": 20
+        },
+        "summed_source_length": {
+          "min": 55,
+          "max": 84
+        },
+        "context_type_by_label": {
+          "!=": {
+            "0": 72,
+            "1": 72
+          },
+          "!=,!=": {
+            "0": 32,
+            "1": 32
+          },
+          "<=": {
+            "0": 28,
+            "1": 28
+          },
+          ">=": {
+            "0": 28,
+            "1": 28
+          }
+        }
+      },
+      "rational": {
+        "forms": 4,
+        "rows": 320,
+        "labels": {
+          "0": 160,
+          "1": 160
+        },
+        "pair_types": {
+          "contrast": 120,
+          "control_positive": 20,
+          "control_negative": 20
+        },
+        "summed_source_length": {
+          "min": 63,
+          "max": 129
+        },
+        "context_type_by_label": {
+          "!=": {
+            "0": 72,
+            "1": 72
+          },
+          "!=,!=": {
+            "0": 32,
+            "1": 32
+          },
+          "<=": {
+            "0": 28,
+            "1": 28
+          },
+          ">=": {
+            "0": 28,
+            "1": 28
+          }
+        }
+      },
+      "inequality": {
+        "forms": 4,
+        "rows": 320,
+        "labels": {
+          "1": 160,
+          "0": 160
+        },
+        "pair_types": {
+          "contrast": 120,
+          "control_positive": 20,
+          "control_negative": 20
+        },
+        "summed_source_length": {
+          "min": 60,
+          "max": 87
+        },
+        "context_type_by_label": {
+          "negative": {
+            "0": 82,
+            "1": 82
+          },
+          "positive": {
+            "0": 78,
+            "1": 78
+          }
+        }
+      }
+    },
+    "test": {
+      "quadratic": {
+        "forms": 10,
+        "rows": 800,
+        "labels": {
+          "0": 400,
+          "1": 400
+        },
+        "pair_types": {
+          "contrast": 300,
+          "control_positive": 50,
+          "control_negative": 50
+        },
+        "summed_source_length": {
+          "min": 53,
+          "max": 78
+        },
+        "context_type_by_label": {
+          "!=": {
+            "0": 180,
+            "1": 180
+          },
+          "!=,!=": {
+            "0": 80,
+            "1": 80
+          },
+          "<=": {
+            "0": 72,
+            "1": 72
+          },
+          ">=": {
+            "0": 68,
+            "1": 68
+          }
+        }
+      },
+      "rational": {
+        "forms": 10,
+        "rows": 800,
+        "labels": {
+          "0": 400,
+          "1": 400
+        },
+        "pair_types": {
+          "contrast": 300,
+          "control_positive": 50,
+          "control_negative": 50
+        },
+        "summed_source_length": {
+          "min": 65,
+          "max": 119
+        },
+        "context_type_by_label": {
+          "!=": {
+            "0": 180,
+            "1": 180
+          },
+          "!=,!=": {
+            "0": 80,
+            "1": 80
+          },
+          "<=": {
+            "0": 70,
+            "1": 70
+          },
+          ">=": {
+            "0": 70,
+            "1": 70
+          }
+        }
+      },
+      "inequality": {
+        "forms": 10,
+        "rows": 800,
+        "labels": {
+          "1": 400,
+          "0": 400
+        },
+        "pair_types": {
+          "contrast": 300,
+          "control_positive": 50,
+          "control_negative": 50
+        },
+        "summed_source_length": {
+          "min": 52,
+          "max": 91
+        },
+        "context_type_by_label": {
+          "negative": {
+            "0": 200,
+            "1": 200
+          },
+          "positive": {
+            "0": 200,
+            "1": 200
+          }
+        }
+      }
+    }
+  }
+}
